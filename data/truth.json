@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "sweep_id": 3,
-  "sweep_date": "2026-12-01",
-  "sweep_note": "Sweep #3 - verification pass: GPT-6.2 Sol reached the ChatGPT Chat tab (paid tiers) with GPT-5.6 retiring Dec 23, Google documented Google-Extended as a standalone token and shipped Dive Deeper links in AI Mode, and citation-mix studies (Semrush, CiteCurrent, Finseo, arXiv 2611.36697) tightened the Reddit, press/Wikipedia and measurement-hygiene evidence. No tactic verdict changed; 5 older links re-checked.",
+  "sweep_id": 4,
+  "sweep_date": "2026-12-07",
+  "sweep_note": "Sweep #4 - measurement week: Google added clicks, CTR and AI impression share to Search Console's generative AI reports and merged Preferred Sources into Favorites (Dec 1), then answered brand queries in AI Mode with a navigational site card and pushed aggregator/supplier features into AI answers (Dec 4). Docs corrections: robots.txt error handling fixed and Storebot-Google moved to special-case crawlers. Claude's hosted browser now identifies as Claude-Agent. One verdict changed: Google AI freshness working -> mixed after a pre-registered B2B study found no cited-vs-retrieved freshness gap; 6 older links re-checked.",
   "site_hint": "https://aisearchos.com/truth-engine",
   "platforms": [
     {
@@ -29,8 +29,8 @@
           "purpose": "Ad landing-page validation; respects robots.txt."
         }
       ],
-      "cites": "Cites fewer sources per answer but absorbs what it cites more deeply — definitions, numbers, comparisons and procedures get lifted into the answer text. October 2026: citations per answer dropped ~40% (8.99→5.43), inline links rose sharply (0.18→2.81).",
-      "field_notes": "Weakest link to classic authority metrics of all major engines — the most open surface for lesser-known brands. Source mix shifts abruptly: Reddit citation share collapsed 86-94% in Aug 2026, and by Nov 2026 user-generated sites were ~1% of ChatGPT citations even though Reddit threads still appeared in 85% of its search results. News/review press (32%) and government/academic sites (29%) dominate now. Bing indexing is the practical gateway: pages absent from Bing rarely cited. 34 of 240 answers cited nothing in Nov 2026 (vs 4 in October) — absence from citations is increasingly normal, not a signal you were dropped.",
+      "cites": "Cites fewer sources per answer but absorbs what it cites more deeply — definitions, numbers, comparisons and procedures get lifted into the answer text. October 2026: citations per answer dropped ~40% (8.99→5.43), inline links rose sharply (0.18→2.81). Dec 2026 (Stacker/Scrunch, 7.7M citations): cites in 98.4% of answers at 9.0 citations each, and returns to the same domains hardest — 22 citations per cited domain vs 7 on AI Mode. Promptly Found (Oct-Nov 2026): 73.4% of its citations go to company websites, 13.8% to government/regulator sites.",
+      "field_notes": "Weakest link to classic authority metrics of all major engines — the most open surface for lesser-known brands. Source mix shifts abruptly: Reddit citation share collapsed 86-94% in Aug 2026, and by Nov 2026 user-generated sites were ~1% of ChatGPT citations even though Reddit threads still appeared in 85% of its search results. News/review press (32%) and government/academic sites (29%) dominate now. Bing indexing is the practical gateway: pages absent from Bing rarely cited. 34 of 240 answers cited nothing in Nov 2026 (vs 4 in October) — absence from citations is increasingly normal, not a signal you were dropped. Dec 2026: Business Hub (verified businesses see mentions, clicks, discovery topics) is the first-party counterweight; ChatGPT added live-event search Nov 30 and movie showtimes Dec 1 in the US.",
       "sources": [
         {
           "label": "Citation vs absorption study (arXiv 2604.25707)",
@@ -51,16 +51,28 @@
         {
           "label": "CiteCurrent source-mix report, Nov 2026",
           "url": "https://citecurrent.com/reports/2026-11/"
+        },
+        {
+          "label": "Stacker/Scrunch citation-frequency study (Dec 2 2026)",
+          "url": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
+        },
+        {
+          "label": "Promptly Found source-type study, Oct-Nov 2026",
+          "url": "https://promptlyfound.com/research/what-ai-answers-cite"
+        },
+        {
+          "label": "ChatGPT release notes (live events, showtimes)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
         }
       ],
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "google-ai",
       "name": "Google AI Overviews & AI Mode",
       "vendor": "Google",
       "engine": "Answers grounded in Google Search — the consensus engine.",
-      "current_model": "Gemini 4 Hydrogen (default for AI Mode since 2026-11-12); paid tiers add Argon/Carbon.",
+      "current_model": "Gemini 4 Hydrogen (default for AI Mode since 2026-11-12); Google AI Pro/Ultra subscribers can pick Gemini 4 Neon or Carbon in AI Mode since 2026-12-03.",
       "crawlers": [
         {
           "token": "Googlebot",
@@ -76,12 +88,16 @@
           "new": true
         },
         {
+          "token": "Google-Lens",
+          "purpose": "User-triggered fetcher that shows up when people submit URLs in Google Lens and Search. Documented 2026-11-27; generally ignores robots.txt, so filter it at CDN/WAF if needed."
+        },
+        {
           "token": "GoogleOther",
           "purpose": "Generic R&D crawler; respects robots.txt."
         }
       ],
       "cites": "Rewards established brand signal hardest of all engines measured — branded anchors 0.628, branded search volume 0.466. Wikipedia, YouTube, Reddit and .gov sources over-indexed. Inline links substantially increased Oct 15 2026; prominent article carousels for timely content.",
-      "field_notes": "AI Mode is the most consensus-driven surface measured: it favors brands the rest of the web already agrees on. Hardest engine for unknown brands; still the one with the most measurable levers. Generative AI performance report in Search Console (since Aug 31 2026) shows impressions for AI Overviews + AI Mode combined. Citation mix is drifting toward social/video: 32% of AI Overview citations in Nov 2026 (YouTube alone 26%), and Google's AI surfaces cited social/UGC 52% more in Aug than Jan 2026 while ChatGPT fell 44%. Since Nov 21-24 the 'Dive deeper' block puts bigger blue links, thumbnails and descriptions at the end of some AI Mode answers — a real click path below the summary.",
+      "field_notes": "AI Mode is the most consensus-driven surface measured: it favors brands the rest of the web already agrees on. Hardest engine for unknown brands; still the one with the most measurable levers. Generative AI performance report in Search Console (since Aug 31 2026) shows impressions for AI Overviews + AI Mode combined. Citation mix is drifting toward social/video: 32% of AI Overview citations in Nov 2026 (YouTube alone 26%), and Google's AI surfaces cited social/UGC 52% more in Aug than Jan 2026 while ChatGPT fell 44%. Since Nov 21-24 the 'Dive deeper' block puts bigger blue links, thumbnails and descriptions at the end of some AI Mode answers — a real click path below the summary. Dec 1 2026: Search Console's generative AI reports added clicks and CTR (AI Overviews + AI Mode still one number), AI query groups with impression share in 20-point bands for groups over 100 impressions, generative-AI reporting for YouTube/Instagram/TikTok/X platform properties, and cross-property 'property groups'. Dec 4: a navigational site card with sitelinks answers brand queries; aggregator and supplier features reached AI Mode and AI Overviews in the EEA, gated on the 'Search generative AI features' control; Favorites (Preferred Sources merged with Discover Follows) give favorited sites a badge and a better shot at supporting links. Dec 2026 core update was preannounced Nov 24 and had not started as of Dec 7 — treat any volatility as something else.",
       "sources": [
         {
           "label": "Ahrefs 75k-brand correlation study, Dec 2022",
@@ -116,11 +132,31 @@
           "url": "https://www.seroundtable.com/google-ai-mode-dive-deeper-feature-live-42589.html"
         },
         {
+          "label": "Search Console: clicks, CTR, query groups, property groups (Dec 1 2026)",
+          "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+        },
+        {
+          "label": "How to be heard within the AI search conversation (Google, Dec 1 2026)",
+          "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+        },
+        {
+          "label": "Favorites for publishers (Google Search docs)",
+          "url": "https://developers.google.com/search/docs/appearance/favorites"
+        },
+        {
+          "label": "Navigational site card in AI Mode (SERoundtable, Dec 4 2026)",
+          "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html"
+        },
+        {
+          "label": "Gemini 4 Neon selectable in AI Mode (SERoundtable, Dec 3 2026)",
+          "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+        },
+        {
           "label": "CiteCurrent source-mix report, Nov 2026",
           "url": "https://citecurrent.com/reports/2026-11/"
         }
       ],
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "perplexity",
@@ -138,8 +174,8 @@
           "purpose": "Fetches a page when a user's question needs it, and links it in the answer. User-requested, so generally ignores robots.txt."
         }
       ],
-      "cites": "Breadth-first citation style with numbered sources; community and technical sources over-indexed; strong grounding discipline — most likely to show the raw source list. Citation counts differ by study (Nov 2026: 4.4 per answer at Mencoro, 8.6 at Babel42; older ~21.7 figure counted differently). The most stable citations of the major engines: 65.5% of cited URLs returned the next day on the same prompt, vs 38.4% on ChatGPT and 31.6% on AI Overviews.",
-      "field_notes": "Community and technical sources over-index. The engine most likely to cite a niche industrial blog if it genuinely answers the question. Citation stability makes it the best engine for week-over-week brand tracking. Agent API effort levels (fast, low, medium, high, xhigh, ultra-preview) affect citation format. Computer/Teammates agents for ongoing work.",
+      "cites": "Breadth-first citation style with numbered sources; community and technical sources over-indexed; strong grounding discipline — most likely to show the raw source list. Citation counts differ by study (Nov 2026: 4.4 per answer at Mencoro, 8.6 at Babel42; older ~21.7 figure counted differently). The most stable citations of the major engines: 65.5% of cited URLs returned the next day on the same prompt, vs 38.4% on ChatGPT and 31.6% on AI Overviews. Dec 2026 (Stacker/Scrunch): cites in 99.7% of answers — highest measured — at 6.3 citations each; Promptly Found put 87% of its citations on company websites, the highest of five engines.",
+      "field_notes": "Community and technical sources over-index. The engine most likely to cite a niche industrial blog if it genuinely answers the question. Citation stability makes it the best engine for week-over-week brand tracking. Agent API effort levels (fast, low, medium, high, xhigh, ultra-preview) affect citation format. Computer/Teammates agents for ongoing work. Dec 2026: the `high` effort level now runs Code Mode (high@2026-12-01.0) — search and fetch settings move into programs and the 40-tool-call limit is gone; pin high@2026-11-11.0 to keep the old behaviour. Gemini 4 Carbon is now on the Orchestrator API.",
       "sources": [
         {
           "label": "Perplexity bots documentation",
@@ -160,9 +196,17 @@
         {
           "label": "AI citation stability, 1.4M answers (Finseo, Nov 2026)",
           "url": "https://finseo.ai/blog/ai-citation-stability"
+        },
+        {
+          "label": "Stacker/Scrunch citation-frequency study (Dec 2 2026)",
+          "url": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
+        },
+        {
+          "label": "Promptly Found source-type study, Oct-Nov 2026",
+          "url": "https://promptlyfound.com/research/what-ai-answers-cite"
         }
       ],
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "claude",
@@ -183,14 +227,23 @@
           "token": "Claude-SearchBot",
           "purpose": "Builds and refreshes Claude's web-search index — improves search-result relevance and accuracy. Distinct from training (ClaudeBot).",
           "new": true
+        },
+        {
+          "token": "Claude-Agent",
+          "purpose": "Not a crawler: a token added to the User-Agent of Anthropic-hosted browsers (Claude Duet and other products) doing agentic browsing for a user. robots.txt rules for ClaudeBot/Claude-User/Claude-SearchBot do not cover it; verify traffic against the Claude-Agent IPs in claude.com/.well-known/sail (SAIL draft, refreshed hourly).",
+          "new": true
         }
       ],
-      "cites": "Most cautious citation posture of the major engines; prefers curated, documentation-style sources over forum content. ~9.7 citations per answer. Cites Wikipedia in 47.5% of answers. Reddit citations effectively 0%. Three search subprocessors: Brave Search, TurboPuffer, Parallel Web Systems (ShapBot, added Oct 15 2026).",
-      "field_notes": "If your content reads like clean documentation — precise names, versions, specs, procedures — Claude retrieves and follows it well. 'No AI training' preference signal now recognized in robots.txt (Oct 30 2026). Blocking ClaudeBot only affects training; blocking Claude-User or Claude-SearchBot reduces search visibility. Least stable citations measured (31.9% of URLs kept next day), so judge Claude presence weekly, not daily.",
+      "cites": "Most cautious citation posture of the major engines; prefers curated, documentation-style sources over forum content. ~9.7 citations per answer. Cites Wikipedia in 47.5% of answers. Reddit citations effectively 0%. Three search subprocessors: Brave Search, TurboPuffer, Parallel Web Systems (ShapBot, added Oct 15 2026). Dec 2026 (Stacker/Scrunch): the least likely of six platforms to cite at all — a citation in only 59.1% of answers (vs 98.4% ChatGPT, 99.7% Perplexity), 7.1 citations when it does.",
+      "field_notes": "If your content reads like clean documentation — precise names, versions, specs, procedures — Claude retrieves and follows it well. 'No AI training' preference signal now recognized in robots.txt (Oct 30 2026). Blocking ClaudeBot only affects training; blocking Claude-User or Claude-SearchBot reduces search visibility. Least stable citations measured (31.9% of URLs kept next day), so judge Claude presence weekly, not daily. Agentic browsing is a separate door: Claude Duet's hosted browser carries the Claude-Agent token, is IP-verifiable, and is controlled independently of the crawler tokens — an over-broad WAF rule that blocks unknown browsers will also block it.",
       "sources": [
         {
           "label": "Anthropic crawlers documentation",
           "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+        },
+        {
+          "label": "Claude-Agent: how Anthropic-hosted browsers identify themselves",
+          "url": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf"
         },
         {
           "label": "Citation vs absorption study (arXiv 2604.25707)",
@@ -199,9 +252,13 @@
         {
           "label": "Claude model docs",
           "url": "https://platform.claude.com/docs/en/models/overview"
+        },
+        {
+          "label": "Stacker/Scrunch citation-frequency study (Dec 2 2026)",
+          "url": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
         }
       ],
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "copilot",
@@ -216,7 +273,7 @@
         }
       ],
       "cites": "AI Overview: short sourced summary atop the SERP. AI Mode: conversational with inline citation chips. Retrieval rides the Bing index; IndexNow recommended.",
-      "field_notes": "Because it rides the Bing index, classic Bing SEO (clean markup, submit via Bing Webmaster Tools) still moves Copilot answers more directly than any 'AI-specific' trick. Two distinct experiences since Nov 2026: AI Mode (conversational) and AI Overview (quick summary). Microsoft recommends IndexNow for freshness. Ads in AI Overviews all markets except China (Nov 19 2026).",
+      "field_notes": "Because it rides the Bing index, classic Bing SEO (clean markup, submit via Bing Webmaster Tools) still moves Copilot answers more directly than any 'AI-specific' trick. Two distinct experiences since Nov 2026: AI Mode (conversational) and AI Overview (quick summary). Microsoft recommends IndexNow for freshness. Ads in AI Overviews all markets except China (Nov 19 2026). No new Bing webmaster posts in the Dec 1-7 window; the latest remains the Oct 13 Topics Portfolio beta in AI Performance.",
       "sources": [
         {
           "label": "Bing Webmaster Tools",
@@ -229,9 +286,13 @@
         {
           "label": "Bing AI Mode rebrand (SEW)",
           "url": "https://searchenginewatch.com/bing-ai-mode-official-copilot-search-ai-overview"
+        },
+        {
+          "label": "Bing Webmaster blog",
+          "url": "https://blogs.bing.com/webmaster/"
         }
       ],
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-07"
     }
   ],
   "tactics": [
@@ -355,7 +416,7 @@
       ],
       "category": "Off-site",
       "verdict": "working",
-      "one_liner": "The single strongest measured correlate of AI visibility across engines.",
+      "one_liner": "The strongest measured correlate of AI visibility — but it is a Google-surface lever, not a universal one.",
       "evidence": [
         {
           "claim": "YouTube mentions correlate ~0.737 with AI visibility — the strongest single factor across ChatGPT, AI Mode and AI Overviews.",
@@ -363,14 +424,28 @@
           "date": "2025-12"
         },
         {
-          "claim": "YouTube is among the most-cited sources on Google's AI surfaces (63% of AI Overviews, 76% in Babel42 Nov 2026 study).",
-          "source": "https://ahrefs.com/blog/ai-brand-visibility-correlations/",
-          "date": "2025-12"
+          "claim": "YouTube appeared in 25.6% of Google AI Overview answers and 14% of AI Mode answers (Oct-Nov 2026, 26,000 answers); ChatGPT linked YouTube in 0.00% of answers. AskWatch (144,473 answers, Oct 7-Dec 2 2026) puts AI Overviews at 25.9% and finds the median cited video has 702 views, with 44.8% of YouTube citations going to videos under 500 views.",
+          "source": "https://promptlyfound.com/research/what-ai-answers-cite",
+          "date": "2026-11-20"
         }
       ],
-      "industrial_note": "Filmed plant tours, machine demos and installation walkthroughs double as citation bait — engineers ask AI 'how does X machine work' and get answered from YouTube.",
+      "per_platform": {
+        "google-ai": {
+          "v": "working",
+          "note": "YouTube is the most-cited site in AI Overviews (~26% of answers), roughly twice Reddit; matters most for courses/training and B2B SaaS questions."
+        },
+        "chatgpt": {
+          "v": "mixed",
+          "note": "Never cites YouTube URLs directly (0.00% of answers in a 26,000-answer study) — any benefit is indirect, through brand familiarity rather than a citing link."
+        },
+        "perplexity": {
+          "v": "mixed",
+          "note": "Rarely surfaces YouTube in the source list (0.3% of answers), though video blocks may be undercounted."
+        }
+      },
+      "industrial_note": "Filmed plant tours, machine demos and installation walkthroughs double as citation bait — engineers ask AI 'how does X machine work' and get answered from YouTube. It does not need production polish: the median cited video has ~700 views, and nearly half of YouTube citations go to videos under 500 views.",
       "confidence": "medium",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "original-stats",
@@ -832,11 +907,16 @@
           "claim": "Invisible prompt-injection text is a platform-risk footgun, never a strategy.",
           "source": "https://www.montrelia.com/geo-aeo-llms-txt-claims-checked",
           "date": "2026"
+        },
+        {
+          "claim": "Google's Dec 2026 guidance: 'Hiring people without disclosure to say nice things on your behalf in discussions? Not authentic, nor as helpful as it might seem.'",
+          "source": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+          "date": "2026-12-01"
         }
       ],
       "industrial_note": "Industrial buyers talk to each other. A paid shill campaign that gets exposed costs more than the mentions were worth — in a market where reputation is the sales cycle.",
       "confidence": "high",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "prompt-stuffing",
@@ -964,29 +1044,34 @@
           "claim": "OtterlyAI experiment (Sep 2026): updating only publication date on 10 articles increased citations 31.5% in 30 days (ChatGPT +692%, Claude +87%, Perplexity +217%).",
           "source": "https://otterly.ai/blog/publication-date-ai-citations-experiment/",
           "date": "2026-09"
+        },
+        {
+          "claim": "Pre-registered 28-day study on 99 B2B SaaS buyer questions (LoudFace/Peec, to 2026-12-01): ChatGPT's cited pages were a median 34 days old and Perplexity's 29, and both engines' cited pages were fresher as a group than pages they retrieved but never cited. AI Overviews cited older pages (median 54 days) and showed no clear cited-vs-retrieved freshness gap.",
+          "source": "https://www.loudface.co/blog/content-freshness",
+          "date": "2026-12-02"
         }
       ],
       "per_platform": {
         "chatgpt": {
           "v": "working",
-          "note": "Strongest freshness bias (958 days avg age of cited content vs 1,432 for non-cited)."
+          "note": "Strongest freshness bias (958 days avg age of cited content vs 1,432 for non-cited); Dec 2026 B2B study: cited pages median 34 days old, fresher than retrieved-but-uncited."
         },
         "google-ai": {
-          "v": "working",
-          "note": "Median AI Overview cited page 88 days old; 87% within year."
+          "v": "mixed",
+          "note": "Cited, but not measurably fresher: AI Overviews median cited page 54 days old vs 48 for retrieved-not-cited (Dec 2026, B2B SaaS). Freshness buys little here — structure and brand consensus do the work. Downgraded from 'working' this sweep."
         },
         "perplexity": {
           "v": "working",
-          "note": "65% of cited pages updated within 1 year."
+          "note": "65% of cited pages updated within 1 year; Dec 2026 B2B study: median 29 days, fresher as a group than retrieved-but-uncited."
         },
         "claude": {
           "v": "working",
           "note": "Freshness matters for search citations."
         }
       },
-      "industrial_note": "Update publication dates when content is substantively refreshed. Google warns against date-only changes. Add real new data, specs, or comparisons — engines detect shallow updates.",
+      "industrial_note": "Update publication dates when content is substantively refreshed. Google warns against date-only changes, and for AI Overviews a fresh stamp alone does not correlate with being cited — add real new data, specs, or comparisons. On ChatGPT and Perplexity the freshness bias is real, so refresh winning pages first.",
       "confidence": "high",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "first-party-reports",
@@ -1015,12 +1100,17 @@
           "claim": "ChatGPT Business Hub beta launched Nov 10 2026: verified businesses see mentions, website clicks, discovery topics, profile views (aggregated 28-day data).",
           "source": "https://help.openai.com/en/articles/20001202",
           "date": "2026-11-10"
+        },
+        {
+          "claim": "Dec 1 2026: Search Console's generative AI reports added clicks and average CTR (previously impressions only), plus AI query groups with impression share in 20-point bands for groups over 100 impressions, generative-AI reporting for YouTube/Instagram/TikTok/X platform properties, and cross-property property groups. AI Overviews and AI Mode remain a single combined number.",
+          "source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+          "date": "2026-12-01"
         }
       ],
       "per_platform": {
         "google-ai": {
           "v": "working",
-          "note": "Search Console Generative AI report: impressions only (no clicks, CTR, position) for AI Overviews + AI Mode combined."
+          "note": "Generative AI report now shows clicks, impressions and CTR for AI Overviews + AI Mode combined (clicks added Dec 1 2026), plus AI query groups and impression share in Insights; no position/query-level data."
         },
         "copilot": {
           "v": "working",
@@ -1148,6 +1238,96 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-07",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "December 2026 Core Update Still Only Preannounced",
+      "summary": "Google preannounced the December 2026 core update on Nov 24, an hour after the November update finished, with no start date. As of Dec 7 the Search Status Dashboard still shows only the preannouncement, and Google told Search Engine Roundtable three times that it has no date yet and the update is 'not imminent'. Several third-party volatility trackers misread the Nov 24 preannouncement date as a rollout start.",
+      "for_b2b": "Any ranking or citation movement since Nov 24 is not this core update. Do not attribute a December dip to it and do not run a migration or template rewrite to 'react' — the update has not begun, and when it does Google will announce it on the dashboard the day it starts.",
+      "source": "https://www.seroundtable.com/google-december-2026-core-update-42615.html"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "Navigational Site Card Answers Brand Queries in AI Mode",
+      "summary": "Google rolled out a navigational site feature in AI Mode: for brand queries it can show a website navigation card with the site name, URL and sitelinks — sometimes with an AI answer below it, sometimes alone. Confirmed by VP of Engineering Rajan Patel, who said the intent is a response with further context below the card but 'perhaps that's not always the case'.",
+      "for_b2b": "Your sitelinks are now part of your AI Mode brand identity. Make sure the pages you want surfaced as sitelinks for '[your brand]' exist, are internally linked with clear anchor text, and are in the site's navigation — that is the asset the card promotes.",
+      "source": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Aggregator and Supplier Features Reach AI Mode and AI Overviews (EEA)",
+      "summary": "Google updated the aggregator and supplier feature documentation on Dec 4 to say both can now appear inside AI Mode and AI Overviews, for EEA users. Aggregator blocks (OTAs, comparison and directory sites) and supplier blocks (direct providers such as hotels, shops and local businesses) had previously shown only in classic results. Eligibility for AI answers runs through the 'Search generative AI features' control in Search Console.",
+      "for_b2b": "For EEA sellers: being listed inside a directory or comparison site is now a route into the AI answer itself, not just the blue links below it. Check that you appear in the aggregators your buyers use, and that your own site is opted into Search generative AI features — otherwise neither block can carry you.",
+      "source": "https://developers.google.com/search/updates"
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Crawler Documentation Corrections; Storebot-Google Reclassified",
+      "summary": "Google's crawling changelog shipped three documentation fixes in the first week of December: Storebot-Google moved from the common crawlers list to the special-case crawlers list (it can ignore robots.txt and runs on special-case IP ranges), robots.txt error handling corrected to add 429 alongside 5xx and clarify DNS/network errors, and Google-Lens added on Nov 27 as a documented user-triggered fetcher.",
+      "for_b2b": "Log-audit accuracy: Google Shopping's Storebot-Google may crawl your cart and checkout flows under Merchant Center agreements and is not bound by your robots.txt rules the way Googlebot is. Identify it by the special-crawlers.json IP ranges, not by user agent alone.",
+      "source": "https://developers.google.com/crawling/docs/changelog"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Gemini 4 Neon Selectable in AI Mode for Google AI Pro and Ultra",
+      "summary": "Google made Gemini 4 Neon selectable in AI Mode for Google AI Pro and Ultra subscribers globally. AI Mode still defaults to Gemini 4 Hydrogen; Neon and Carbon are chosen via the '+' button in the search bar. Google pitches Neon for 'tougher, multi-step questions' with direct answers and fresh links.",
+      "for_b2b": "Subscribers now get a materially different reasoning model behind the same AI Mode surface, so two people asking the same question may get answers from different models. When you audit AI Mode, record which model was selected — otherwise you are comparing apples to oranges.",
+      "source": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "claude",
+      "impact": "medium",
+      "title": "Claude-Agent Token Documented for Anthropic-Hosted Browsers",
+      "summary": "Anthropic documented how its agentic browser identifies itself: requests carry a normal browser User-Agent with the token Claude-Agent added (e.g. 'compatible; Claude-Agent/1.0'), from IPs published at claude.com/.well-known/sail under the Claude-Agent service. It is separate from ClaudeBot, Claude-User and Claude-SearchBot, and Anthropic does not say whether it reads robots.txt. Anyone can send the token, so IP verification is required.",
+      "for_b2b": "This is a buyer's agent visiting your site, not a crawler — allow it and it can complete a task (register, check stock, fill a form) for a customer; block it and that task fails. If your WAF blocks unknown browsers on login or checkout, test that Claude-Agent is not caught in the net.",
+      "source": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "chatgpt",
+      "impact": "medium",
+      "title": "Stacker/Scrunch: How Often Each Engine Cites at All (7.7M citations)",
+      "summary": "Analysis of 1.1M AI responses and 7.7M citations (May-Nov 2026) found Perplexity cites a source in 99.7% of answers, ChatGPT 98.4%, AI Overviews 96.9%, AI Mode 85.7%, Gemini 61.3% and Claude 59.1%. Citations per answer where cited: ChatGPT 9.0, AI Mode 8.8, AI Overviews 7.8, Claude 7.1, Perplexity 6.3. ChatGPT returned to the same domains hardest — 22 citations per cited domain, vs 7 on AI Mode.",
+      "for_b2b": "A missing citation on Claude or Gemini is often not a visibility failure — those engines frequently answer without citing anything. Judge each engine against its own citation rate, and treat ChatGPT's narrow source base as a moat: getting into its repeat set matters more than one lucky citation.",
+      "source": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "Freshness Study: ChatGPT and Perplexity Prefer Newer Pages, AI Overviews Do Not",
+      "summary": "A pre-registered 28-day study of 99 B2B SaaS buyer questions (to Dec 1 2026) dated every retrieved page. Median age of cited pages: ChatGPT 34 days, Perplexity 29, AI Overviews 54. On ChatGPT and Perplexity, cited pages were fresher as a group than pages the engine read and did not cite; AI Overviews showed no clear difference. 72.4% of ChatGPT's and 74.1% of Perplexity's cited pages were updated within 90 days.",
+      "for_b2b": "Refresh-first is a ChatGPT and Perplexity play, not a Google one. For AI Overviews, freshness is table stakes at best — Google will cite a 54-day-old page as readily as whatever you published yesterday, so spend the effort on extractable structure and off-site consensus instead.",
+      "source": "https://www.loudface.co/blog/content-freshness"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "google-ai",
+      "impact": "high",
+      "title": "Search Console Adds Clicks, CTR, AI Query Groups and Impression Share",
+      "summary": "Google added clicks and average CTR to the generative AI performance reports in Search Console (Search results and Discover), plus AI query groups with impression share — shown as a 0-20/20-40/40-60/60-80/80-100% band for groups with over 100 impressions — generative-AI reporting for linked YouTube, Instagram, TikTok and X properties, and cross-property 'property groups'. AI Overviews and AI Mode still report as one combined number.",
+      "for_b2b": "The first first-party click data for AI surfaces. Two cautions: these clicks were already counted in your normal Search totals and are now merely separated out, and identification of AI traffic in your own analytics is a separate job. Impression share per query group is the metric to watch for a brand moving up the shortlist.",
+      "source": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "Google Publishes 'How to be Heard within the AI Search Conversation'; Preferred Sources Becomes Favorites",
+      "summary": "Danny Sullivan's post says AI Overviews and AI Mode run on core Search ranking and quality systems, so existing SEO guidance still holds; it recommends unique first-hand content, multimodal assets (one in five AI Mode searches uses voice, images or documents), authentic participation on social, forums and reviews, and building direct connections. Preferred Sources and Discover Follows were merged into Favorites: favorited sites are more likely to appear as a supporting link with a Favorite badge in AI Mode and AI Overviews.",
+      "for_b2b": "This is Google explicitly naming the levers it rewards: original experience, images and video, authentic third-party participation, and a Favorites button you can ask visitors to press. The Favorites button is a two-line implementation and the only on-site control Google says improves supporting-link eligibility for people who already know you.",
+      "source": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation"
+    },
     {
       "date": "2026-11-25",
       "platform": "chatgpt",
@@ -1485,6 +1665,24 @@
       "value": "34 of 240, up from 4 in October",
       "as_of": "2026-11-16",
       "source": "https://citecurrent.com/reports/2026-11/"
+    },
+    {
+      "stat": "Share of AI responses containing at least one citation (May-Nov 2026)",
+      "value": "Perplexity 99.7% · ChatGPT 98.4% · AI Overviews 96.9% · AI Mode 85.7% · Gemini 61.3% · Claude 59.1%",
+      "as_of": "2026-12-02",
+      "source": "https://stacker.com/blog/which-ai-platforms-show-their-sources-what-6-months-of-data-reveals"
+    },
+    {
+      "stat": "Median days since last update of cited pages (99 B2B SaaS questions, to 2026-12-01)",
+      "value": "ChatGPT 34 · Perplexity 29 · AI Overviews 54",
+      "as_of": "2026-12-02",
+      "source": "https://www.loudface.co/blog/content-freshness"
+    },
+    {
+      "stat": "Share of AI Overview answers that cite YouTube",
+      "value": "25.6%-26.3%",
+      "as_of": "2026-12-06",
+      "source": "https://machinerelations.ai/index/engines"
     }
   ]
 }
