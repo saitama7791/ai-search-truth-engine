@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "sweep_id": 5,
-  "sweep_date": "2026-12-21",
-  "sweep_note": "Sweep #5 - measurement goes programmatic and the models move fast: Search Console's generative AI data reached the Search Analytics API (Dec 9) and Google Analytics (Dec 10), GPT-6.3 Astra shipped in ChatGPT/Codex/API (Dec 11) and Chat and Work merged (Dec 14), Google released Gemini Helium for AI Mode subscribers (Dec 18) and the December core update finished (Dec 18), and Microsoft confirmed Web IQ as the Bing-index grounding layer behind both Copilot and ChatGPT (Dec 16); no verdict changed, 5 older links re-checked.",
+  "sweep_id": 6,
+  "sweep_date": "2027-01-01",
+  "sweep_note": "Sweep #6 - a quiet week on the engines themselves, but two useful disclosures: OpenAI published how ChatGPT search ranks results (relevance, recency, intent, with query rewriting and Memory shaping the query), and Perplexity opened its Search API index (100B documents, minutes not days) and added a Chromium browser to the Agent API; Google preannounced a January 2027 core update focused on freshness, shipped a December spam update, and added autocomplete to the AI Overviews/AI Mode follow-up box; ChatGPT dots gained outbound email and ChatGPT for Marketing launched; no tactic verdict changed.",
   "site_hint": "https://aisearchos.com/truth-engine",
   "platforms": [
     {
@@ -30,7 +30,7 @@
         }
       ],
       "cites": "Cites fewer sources per answer but absorbs what it cites more deeply — definitions, numbers, comparisons and procedures get lifted into the answer text. October 2026: citations per answer dropped ~40% (8.99→5.43), inline links rose sharply (0.18→2.81). Dec 2026 (Stacker/Scrunch, 7.7M citations): cites in 98.4% of answers at 9.0 citations each, and returns to the same domains hardest — 22 citations per cited domain vs 7 on AI Mode. Promptly Found (Oct-Nov 2026): 73.4% of its citations go to company websites, 13.8% to government/regulator sites.",
-      "field_notes": "Weakest link to classic authority metrics of all major engines — the most open surface for lesser-known brands. Source mix shifts abruptly: Reddit citation share collapsed 86-94% in Aug 2026, and by Nov 2026 user-generated sites were ~1% of ChatGPT citations even though Reddit threads still appeared in 85% of its search results. News/review press (32%) and government/academic sites (29%) dominate now. Bing indexing is the practical gateway: pages absent from Bing rarely cited. 34 of 240 answers cited nothing in Nov 2026 (vs 4 in October) — absence from citations is increasingly normal, not a signal you were dropped. Dec 2026: Business Hub (verified businesses see mentions, clicks, discovery topics) is the first-party counterweight; ChatGPT added live-event search Nov 30 and movie showtimes Dec 1 in the US.",
+      "field_notes": "Weakest link to classic authority metrics of all major engines — the most open surface for lesser-known brands. Source mix shifts abruptly: Reddit citation share collapsed 86-94% in Aug 2026, and by Nov 2026 user-generated sites were ~1% of ChatGPT citations even though Reddit threads still appeared in 85% of its search results. News/review press (32%) and government/academic sites (29%) dominate now. Bing indexing is the practical gateway: pages absent from Bing rarely cited. 34 of 240 answers cited nothing in Nov 2026 (vs 4 in October) — absence from citations is increasingly normal, not a signal you were dropped. Dec 2026: Business Hub (verified businesses see mentions, clicks, discovery topics) is the first-party counterweight; ChatGPT added live-event search Nov 30 and movie showtimes Dec 1 in the US. Dec 2026 additions: OpenAI published how ChatGPT search ranks results - relevance, recency and intent - with query rewriting and Memory shaping the issued queries (Dec 24); dots gained outbound email from @dotmail.com and can compare replies (Dec 15); ChatGPT for Marketing plugin launched (Dec 18); Business Hub now allows a business name change once every 60 days (Dec 30).",
       "sources": [
         {
           "label": "Citation vs absorption study (arXiv 2604.25707)",
@@ -71,9 +71,25 @@
         {
           "label": "Microsoft Web IQ FAQ (Bing index grounds Copilot and ChatGPT)",
           "url": "https://learn.microsoft.com/en-us/web-iq/resources/faq"
+        },
+        {
+          "label": "ChatGPT search recommendation, ranking, and personalization (OpenAI Help, Dec 24 2026)",
+          "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+        },
+        {
+          "label": "ChatGPT release notes (dots email, Dec 15 2026)",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "label": "Market beyond your means - ChatGPT for Marketing (OpenAI, Dec 18 2026)",
+          "url": "https://openai.com/index/market-beyond-your-means/"
+        },
+        {
+          "label": "Setting up your business on ChatGPT (60-day name change, Dec 30 2026)",
+          "url": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt"
         }
       ],
-      "last_verified": "2026-12-21"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "google-ai",
@@ -105,7 +121,7 @@
         }
       ],
       "cites": "Rewards established brand signal hardest of all engines measured — branded anchors 0.628, branded search volume 0.466. Wikipedia, YouTube, Reddit and .gov sources over-indexed. Inline links substantially increased Oct 15 2026; prominent article carousels for timely content.",
-      "field_notes": "AI Mode is the most consensus-driven surface measured: it favors brands the rest of the web already agrees on. Hardest engine for unknown brands; still the one with the most measurable levers. Generative AI performance report in Search Console (since Aug 31 2026) shows impressions for AI Overviews + AI Mode combined. Citation mix is drifting toward social/video: 32% of AI Overview citations in Nov 2026 (YouTube alone 26%), and Google's AI surfaces cited social/UGC 52% more in Aug than Jan 2026 while ChatGPT fell 44%. Since Nov 21-24 the 'Dive deeper' block puts bigger blue links, thumbnails and descriptions at the end of some AI Mode answers — a real click path below the summary. Dec 1 2026: Search Console's generative AI reports added clicks and CTR (AI Overviews + AI Mode still one number), AI query groups with impression share in 20-point bands for groups over 100 impressions, generative-AI reporting for YouTube/Instagram/TikTok/X platform properties, and cross-property 'property groups'. Dec 4: a navigational site card with sitelinks answers brand queries; aggregator and supplier features reached AI Mode and AI Overviews in the EEA, gated on the 'Search generative AI features' control; Favorites (Preferred Sources merged with Discover Follows) give favorited sites a badge and a better shot at supporting links. Dec 2026 core update was preannounced Nov 24, released Dec 2 (Google confirmed the date on Dec 16) and completed Dec 18, focused on understanding longer and more complex questions and on personalization. Dec 9: generative AI performance data (clicks, impressions, CTR) reached the Search Analytics API via scope=generativeAi, back to May 18 2026; Dec 10: the same data appears in a Generative AI report in Google Analytics for linked Search Console properties. Dec 11: scrollable 'Where to learn more' publisher cards at the bottom of some AI Mode results.",
+      "field_notes": "AI Mode is the most consensus-driven surface measured: it favors brands the rest of the web already agrees on. Hardest engine for unknown brands; still the one with the most measurable levers. Generative AI performance report in Search Console (since Aug 31 2026) shows impressions for AI Overviews + AI Mode combined. Citation mix is drifting toward social/video: 32% of AI Overview citations in Nov 2026 (YouTube alone 26%), and Google's AI surfaces cited social/UGC 52% more in Aug than Jan 2026 while ChatGPT fell 44%. Since Nov 21-24 the 'Dive deeper' block puts bigger blue links, thumbnails and descriptions at the end of some AI Mode answers — a real click path below the summary. Dec 1 2026: Search Console's generative AI reports added clicks and CTR (AI Overviews + AI Mode still one number), AI query groups with impression share in 20-point bands for groups over 100 impressions, generative-AI reporting for YouTube/Instagram/TikTok/X platform properties, and cross-property 'property groups'. Dec 4: a navigational site card with sitelinks answers brand queries; aggregator and supplier features reached AI Mode and AI Overviews in the EEA, gated on the 'Search generative AI features' control; Favorites (Preferred Sources merged with Discover Follows) give favorited sites a badge and a better shot at supporting links. Dec 2026 core update was preannounced Nov 24, released Dec 2 (Google confirmed the date on Dec 16) and completed Dec 18, focused on understanding longer and more complex questions and on personalization. Dec 9: generative AI performance data (clicks, impressions, CTR) reached the Search Analytics API via scope=generativeAi, back to May 18 2026; Dec 10: the same data appears in a Generative AI report in Google Analytics for linked Search Console properties. Dec 11: scrollable 'Where to learn more' publisher cards at the bottom of some AI Mode results. Dec 2026 additions: autocomplete suggestions now appear in the AI Overviews and AI Mode follow-up ('Ask anything') box (Dec 25); the December 2026 spam update ran Dec 8-9; Google preannounced a January 2027 core update focused on freshness (Dec 16); Google's year-end Search Central recap (Dec 29) indexes the year's Search Console and AI reporting changes. The December 2026 core update completed Dec 18.",
       "sources": [
         {
           "label": "Ahrefs 75k-brand correlation study, Dec 2022",
@@ -178,9 +194,25 @@
         {
           "label": "Where to learn more publisher cards in AI Mode (SERoundtable, Dec 11 2026)",
           "url": "https://seroundtable.com/google-ai-mode-where-learn-more-42736.html"
+        },
+        {
+          "label": "Autocomplete in AI Overviews & AI Mode follow-up box (SERoundtable, Dec 25 2026)",
+          "url": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+        },
+        {
+          "label": "December 2026 spam update (Search Status Dashboard)",
+          "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
+        },
+        {
+          "label": "January 2027 core update preannounced (Search Status Dashboard)",
+          "url": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+        },
+        {
+          "label": "Thank you, 2026! Search Central year-end recap (Dec 29 2026)",
+          "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026"
         }
       ],
-      "last_verified": "2026-12-21"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "perplexity",
@@ -199,7 +231,7 @@
         }
       ],
       "cites": "Breadth-first citation style with numbered sources; community and technical sources over-indexed; strong grounding discipline — most likely to show the raw source list. Citation counts differ by study (Nov 2026: 4.4 per answer at Mencoro, 8.6 at Babel42; older ~21.7 figure counted differently). The most stable citations of the major engines: 65.5% of cited URLs returned the next day on the same prompt, vs 38.4% on ChatGPT and 31.6% on AI Overviews. Dec 2026 (Stacker/Scrunch): cites in 99.7% of answers — highest measured — at 6.3 citations each; Promptly Found put 87% of its citations on company websites, the highest of five engines.",
-      "field_notes": "Community and technical sources over-index. The engine most likely to cite a niche industrial blog if it genuinely answers the question. Citation stability makes it the best engine for week-over-week brand tracking. Agent API effort levels (fast, low, medium, high, xhigh, ultra-preview) affect citation format. Computer/Teammates agents for ongoing work. Dec 2026: the `high` effort level now runs Code Mode (high@2026-12-01.0) — search and fetch settings move into programs and the 40-tool-call limit is gone; pin high@2026-11-11.0 to keep the old behaviour. Gemini 4 Carbon is now on the Orchestrator API. Dec 14 2026: the company closed a funding round at a $35B valuation with substantial Nvidia backing (CEO's own figures: revenue up 4.5x YoY, burn down 47%; round size undisclosed). Dec 18: Gemini Helium added to the Agent and Orchestrator APIs, and the Orchestrator API now generates images and video (Dec 14).",
+      "field_notes": "Community and technical sources over-index. The engine most likely to cite a niche industrial blog if it genuinely answers the question. Citation stability makes it the best engine for week-over-week brand tracking. Agent API effort levels (fast, low, medium, high, xhigh, ultra-preview) affect citation format. Computer/Teammates agents for ongoing work. Dec 2026: the `high` effort level now runs Code Mode (high@2026-12-01.0) — search and fetch settings move into programs and the 40-tool-call limit is gone; pin high@2026-11-11.0 to keep the old behaviour. Gemini 4 Carbon is now on the Orchestrator API. Dec 14 2026: the company closed a funding round at a $35B valuation with substantial Nvidia backing (CEO's own figures: revenue up 4.5x YoY, burn down 47%; round size undisclosed). Dec 18: Gemini Helium added to the Agent and Orchestrator APIs, and the Orchestrator API now generates images and video (Dec 14). Dec 2026 additions: Search API rebuilt on a 100B-document live index with trust-aware reranking (Dec 21); Agent API gained a Chromium browser tool for interaction-gated pages (Dec 10); multiplayer Teammates launched (Dec 9).",
       "sources": [
         {
           "label": "Perplexity bots documentation",
@@ -232,9 +264,21 @@
         {
           "label": "$35B valuation round with Nvidia backing (SiliconANGLE, Dec 14 2026)",
           "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+        },
+        {
+          "label": "Improving the Perplexity Search API (Dec 21 2026)",
+          "url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"
+        },
+        {
+          "label": "Introducing the browser in the Agent API (Dec 10 2026)",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+        },
+        {
+          "label": "Teammates now work together (Dec 9 2026)",
+          "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates"
         }
       ],
-      "last_verified": "2026-12-21"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "claude",
@@ -1090,6 +1134,11 @@
           "claim": "Pre-registered 28-day study on 99 B2B SaaS buyer questions (LoudFace/Peec, to 2026-12-01): ChatGPT's cited pages were a median 34 days old and Perplexity's 29, and both engines' cited pages were fresher as a group than pages they retrieved but never cited. AI Overviews cited older pages (median 54 days) and showed no clear cited-vs-retrieved freshness gap.",
           "source": "https://www.loudface.co/blog/content-freshness",
           "date": "2026-12-02"
+        },
+        {
+          "claim": "OpenAI documents recency as one of three ChatGPT search ranking factors (alongside relevance and intent), noting recent information may carry more weight for fast-changing topics such as train delays or election results.",
+          "source": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+          "date": "2026-12-24"
         }
       ],
       "per_platform": {
@@ -1112,7 +1161,7 @@
       },
       "industrial_note": "Update publication dates when content is substantively refreshed. Google warns against date-only changes, and for AI Overviews a fresh stamp alone does not correlate with being cited — add real new data, specs, or comparisons. On ChatGPT and Perplexity the freshness bias is real, so refresh winning pages first.",
       "confidence": "high",
-      "last_verified": "2026-12-07"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "first-party-reports",
@@ -1285,6 +1334,69 @@
   ],
   "updates": [
     {
+      "date": "2026-12-30",
+      "platform": "chatgpt",
+      "impact": "low",
+      "title": "Business Name Can Be Changed Once Every 60 Days in Business Hub",
+      "summary": "OpenAI's Business Hub help page now says a claimed business can change its public name once every 60 days (from publication), and only to a name related to the original; capitalization can be changed at any time without restarting the wait. Earlier versions allowed capitalization changes only.",
+      "for_b2b": "If your ChatGPT Business Profile carries a typo or an auto-filled website address, you can now correct it - but plan the edit, because the 60-day clock applies to the whole business, not to the individual editor.",
+      "source": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt"
+    },
+    {
+      "date": "2026-12-29",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Google Search Central Year-End Recap",
+      "summary": "Google's Search Relations team published a 2026 recap listing the year's changes across Search and Search Console, including generative AI performance reports (plus clicks, CTR, property groups, impression share and AI query groups), web multimodal reporting, platform properties, Search profiles, and Search Console API upgrades.",
+      "for_b2b": "Useful as a single index of what shipped in 2026 and what to verify you have actually enabled (platform properties, Favorites button, API pulls) before the January 2027 core update.",
+      "source": "https://developers.google.com/search/blog/2026/12/thank-you-2026"
+    },
+    {
+      "date": "2026-12-25",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Autocomplete Added to AI Overviews and AI Mode Follow-Up Box",
+      "summary": "Google rolled out autocomplete search suggestions as you type in the AI Overview and AI Mode follow-up ('Ask anything') box, after testing it in AI Mode in June 2026. There is no setting to disable it.",
+      "for_b2b": "Follow-up queries now get suggested completions, which may steer users toward longer, more specific questions - the same long, multi-part queries the January 2027 core update targets. Cover the sub-questions your buyers actually combine.",
+      "source": "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html"
+    },
+    {
+      "date": "2026-12-24",
+      "platform": "google-ai",
+      "impact": "low",
+      "title": "Unannounced Search Console MCP Endpoint to Be Taken Down",
+      "summary": "An undocumented Google Search Console MCP server (searchconsole.googleapis.com/mcp) was spotted in the wild returning clicks, impressions, CTR and position, including generative AI data by day and page. John Mueller confirmed it is not an official interface and will be taken down; Google points teams to the supported Search Console API.",
+      "for_b2b": "Do not build workflows on the MCP endpoint. The supported path for first-party AI click data remains the Search Console API with scope=generativeAi (data from May 18 2026).",
+      "source": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+    },
+    {
+      "date": "2026-12-24",
+      "platform": "chatgpt",
+      "impact": "medium",
+      "title": "OpenAI Publishes How ChatGPT Search Ranks Results",
+      "summary": "OpenAI added a help-center page stating ChatGPT search ranks results by relevance, recency and intent, may turn one request into multiple search queries, and can work with other search providers whose ranking systems influence the Sources panel order. Memory, custom instructions, connected apps and location can shape which queries are issued.",
+      "for_b2b": "The first public statement of ChatGPT's ranking factors. Recency is now documented, not inferred - keep winning pages genuinely updated. Because two people typing the same sentence can trigger different background queries, there is no single ChatGPT ranking to optimize for; measure presence across repeated runs.",
+      "source": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+    },
+    {
+      "date": "2026-12-21",
+      "platform": "perplexity",
+      "impact": "medium",
+      "title": "Perplexity Details Its Search API Index and Filtering",
+      "summary": "Perplexity's upgraded Search API post describes a 100B-document live index drawn from a 300B-document archive: filtering and deduplication remove ~130B non-indexable/duplicate pages, a further ~70B low-scoring documents are cut, newly crawled pages enter the index in minutes, and trust-aware reranking raised high-trust documents in the top 10 by 72% while cutting low-trust by 48%.",
+      "for_b2b": "Perplexity is explicit that high-quality, trusted pages are retained (~97% of its 'high quality and trust' class) while low-value pages are pruned. Clean, extractable, primary-source content with real evidence is the durable entry ticket; thin or duplicated pages are the ones dropped.",
+      "source": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"
+    },
+    {
+      "date": "2026-12-18",
+      "platform": "chatgpt",
+      "impact": "low",
+      "title": "ChatGPT for Marketing Plugin Launches",
+      "summary": "OpenAI launched ChatGPT for Marketing, a plugin connecting ChatGPT to ~50 marketing tools (research, planning, design, video, email) and building a brand context hub from guidelines, templates and past campaigns. Available on Plus, Pro, Business, Enterprise and Edu.",
+      "for_b2b": "A productivity tool, not a search change - but it means more marketing teams will use ChatGPT to draft and compare vendor content, so clear, quotable specs and comparison-ready pages matter more. No effect on citation behaviour.",
+      "source": "https://openai.com/index/market-beyond-your-means/"
+    },
+    {
       "date": "2026-12-18",
       "platform": "google-ai",
       "impact": "medium",
@@ -1304,12 +1416,30 @@
     },
     {
       "date": "2026-12-16",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "January 2027 Core Update Preannounced (Freshness Focus)",
+      "summary": "Google preannounced a January 2027 core update on the Search Status Dashboard, focused on improving how its systems evaluate content, including freshness, especially for longer, more complex questions. It applies to all locations and languages; no release date or rollout length has been given. The December 2026 core update finished Dec 18.",
+      "for_b2b": "A second core update may start before teams finish measuring the December one. Record a baseline now (pre-January) and refresh pages whose facts have gone stale - freshness is the stated focus, but Google's 'query deserves freshness' systems already reward genuinely updated content.",
+      "source": "https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp"
+    },
+    {
+      "date": "2026-12-16",
       "platform": "copilot",
       "impact": "medium",
       "title": "Microsoft Documents Web IQ as the Bing-Index Grounding Behind Copilot and ChatGPT",
       "summary": "Microsoft published Web IQ, its AI-native web search and grounding API built on the Bing web index, stating it powers frontier assistants 'including Microsoft Copilot and ChatGPT'. The FAQ says it uses the same index Microsoft's AI products depend on, with no separate submission path: sitemaps, IndexNow and Bing Webmaster Tools are the way in.",
       "for_b2b": "The clearest public Microsoft statement that Bing indexation feeds both Copilot and ChatGPT. One Bing presence (Webmaster Tools + IndexNow) is now the documented gateway to two of the five major engines; treat it as priority infrastructure, not an afterthought.",
       "source": "https://devblogs.microsoft.com/webiq/"
+    },
+    {
+      "date": "2026-12-15",
+      "platform": "chatgpt",
+      "impact": "medium",
+      "title": "ChatGPT Dots Can Now Email Businesses and Compare Replies",
+      "summary": "ChatGPT's always-on agents ('dots') gained the ability to send email from their own @dotmail.com addresses to outside recipients (rolling out to Plus, Pro and Business) and to read and compare the replies - for example, emailing several venues or contractors and comparing quotes. Enterprise dots remain restricted to their owner.",
+      "for_b2b": "A buyer's agent can now write to your business by email, read your reply, and compare it with competitors' quotes. Make sure mail from dotmail.com reaches your inbox (not spam), and put price, inclusions and available dates in the body of your standard reply.",
+      "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "date": "2026-12-14",
@@ -1358,6 +1488,15 @@
     },
     {
       "date": "2026-12-10",
+      "platform": "perplexity",
+      "impact": "medium",
+      "title": "Agent API Adds a Chromium Browser Tool",
+      "summary": "Perplexity added a browser tool to the Agent API: a Chromium instance in the agent's sandbox that reads pages as an accessibility tree, clicks, fills forms, downloads files and takes screenshots, so agents can reach content behind interactions that search and fetch cannot (e.g. prices gated on a product configuration).",
+      "for_b2b": "Buying and research agents can now interact with your site, not just read it. Task-completable pages (clear forms, readable spec tables, no JS-only gating) become shortlist bait; a site that only reads well to a summarizer is no longer enough.",
+      "source": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    },
+    {
+      "date": "2026-12-10",
       "platform": "google-ai",
       "impact": "medium",
       "title": "Google Analytics Adds a Generative AI Report from Search Console",
@@ -1376,6 +1515,15 @@
     },
     {
       "date": "2026-12-09",
+      "platform": "perplexity",
+      "impact": "low",
+      "title": "Multiplayer Teammates Launch",
+      "summary": "Perplexity launched multiplayer Teammates: colleagues and multiple Teammates can share a Project workspace, edit the same artifacts, and coordinate; a Multiagent level splits a hard task across agents on different frontier models. Available on the web for Max subscribers and Enterprise.",
+      "for_b2b": "Buyer-side research agents are becoming collaborative and persistent. Keep your specs, pricing and availability machine-readable and current, because an agent may revisit them across a multi-week project.",
+      "source": "https://www.perplexity.ai/hub/blog/multiplayer-teammates"
+    },
+    {
+      "date": "2026-12-09",
       "platform": "google-ai",
       "impact": "medium",
       "title": "Search Analytics API Adds Generative AI Data (scope=generativeAi)",
@@ -1384,22 +1532,13 @@
       "source": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "platform": "google-ai",
-      "impact": "medium",
-      "title": "Siege Media: Links Inside Google AI Answers Clicked 17% Less Often",
-      "summary": "Across 143 sites in Search Console data from September to November 2026, the median site's click rate on links inside Google's AI answers was 1.07% versus 1.46% for regular search results - about 17% lower when each site is compared with itself. Blog posts, guides, product and category pages did better in AI answers; homepages did much worse and dragged the average down. Early data from one agency portfolio, not an industry benchmark.",
-      "for_b2b": "Deep pages earn the click; homepages lose to the blue link. Point AI-visible content at specific product, spec and guide pages rather than the homepage, and measure with Search Console's AI report rather than assuming presence in answers equals traffic.",
-      "source": "https://ppc.land/links-in-googles-ai-answers-get-clicked-17-less-often-siege-media-finds/"
-    },
-    {
-      "date": "2026-12-02",
-      "platform": "google-ai",
-      "impact": "medium",
-      "title": "First AI CTR Data: 0.15% Weighted Average, Range 0.09%-4.74%",
-      "summary": "After Search Console began showing AI clicks and CTR, Barry Schwartz aggregated over 10 sites with 165M combined AI impressions and about 250k clicks: a weighted average CTR of 0.15%, with site-level rates from 0.09% to 4.74% (a roughly 53x spread). One site accounted for 92.8% of impressions but 68.5% of clicks, pulling the average down. Five of ten sites were below 1%.",
-      "for_b2b": "Do not treat 0.15% as a benchmark - it is a small, self-selected sample dominated by one site. The real lesson: AI clicks vary enormously by site, query and page type, so measure your own numbers before deciding AI search is or isn't worth the effort.",
-      "source": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html"
+      "impact": "low",
+      "title": "December 2026 Spam Update Ran (Dec 8-9)",
+      "summary": "Google released the December 2026 spam update on Dec 8; it completed Dec 9, applied globally to all languages, and ran inside the December core update window. Google's spam policies target scaled content abuse, cloaking, keyword stuffing and expired-domain abuse.",
+      "for_b2b": "A ranking drop that began Dec 8-9 is more likely this spam update than the core update. Audit for scaled or templated content and cloaking before assuming a core-update effect; recovery takes months.",
+      "source": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z"
     },
     {
       "date": "2026-12-07",
@@ -1440,11 +1579,29 @@
     {
       "date": "2026-12-03",
       "platform": "google-ai",
+      "impact": "medium",
+      "title": "Siege Media: Links Inside Google AI Answers Clicked 17% Less Often",
+      "summary": "Across 143 sites in Search Console data from September to November 2026, the median site's click rate on links inside Google's AI answers was 1.07% versus 1.46% for regular search results - about 17% lower when each site is compared with itself. Blog posts, guides, product and category pages did better in AI answers; homepages did much worse and dragged the average down. Early data from one agency portfolio, not an industry benchmark.",
+      "for_b2b": "Deep pages earn the click; homepages lose to the blue link. Point AI-visible content at specific product, spec and guide pages rather than the homepage, and measure with Search Console's AI report rather than assuming presence in answers equals traffic.",
+      "source": "https://ppc.land/links-in-googles-ai-answers-get-clicked-17-less-often-siege-media-finds/"
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "google-ai",
       "impact": "low",
       "title": "Gemini 4 Neon Selectable in AI Mode for Google AI Pro and Ultra",
       "summary": "Google made Gemini 4 Neon selectable in AI Mode for Google AI Pro and Ultra subscribers globally. AI Mode still defaults to Gemini 4 Hydrogen; Neon and Carbon are chosen via the '+' button in the search bar. Google pitches Neon for 'tougher, multi-step questions' with direct answers and fresh links.",
       "for_b2b": "Subscribers now get a materially different reasoning model behind the same AI Mode surface, so two people asking the same question may get answers from different models. When you audit AI Mode, record which model was selected — otherwise you are comparing apples to oranges.",
       "source": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "google-ai",
+      "impact": "medium",
+      "title": "First AI CTR Data: 0.15% Weighted Average, Range 0.09%-4.74%",
+      "summary": "After Search Console began showing AI clicks and CTR, Barry Schwartz aggregated over 10 sites with 165M combined AI impressions and about 250k clicks: a weighted average CTR of 0.15%, with site-level rates from 0.09% to 4.74% (a roughly 53x spread). One site accounted for 92.8% of impressions but 68.5% of clicks, pulling the average down. Five of ten sites were below 1%.",
+      "for_b2b": "Do not treat 0.15% as a benchmark - it is a small, self-selected sample dominated by one site. The real lesson: AI clicks vary enormously by site, query and page type, so measure your own numbers before deciding AI search is or isn't worth the effort.",
+      "source": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html"
     },
     {
       "date": "2026-12-02",
